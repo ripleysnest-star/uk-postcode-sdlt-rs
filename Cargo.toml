@@ -1,0 +1,9 @@
+[package]
+name = "uk-postcode-sdlt"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency UK postcode area validator and 2026 England/NI SDLT, Scotland LBTT, and Wales LTT calculator."
+homepage = "https://askpostcode.co.uk/stamp-duty-calculator"
+repository = "https://github.com/ripleysnest-star/uk-postcode-sdlt-rs"
+readme = "README.md"
